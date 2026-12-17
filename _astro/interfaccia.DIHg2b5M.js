@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,n){t&&(clearTimeout(e.get(t)),t.textContent=``,e.set(t,setTimeout(()=>{t.textContent=n},100)))}function n(e,t,n){let r=e===`Aggiungi alla richiesta`;return{testo:n?r?`Aggiunto · Rimuovi`:`Aggiunto: ${t} · Rimuovi`:e,ripetiNome:r}}export{n,t};

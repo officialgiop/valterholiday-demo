@@ -1,0 +1,1 @@
+import{t as e}from"./persone.BKrhgcH9.js";var t=document.getElementById(`avvio`);t.addEventListener(`submit`,e=>{e.preventDefault(),location.assign(`/valterholiday-demo/preventivo/`)}),e(t);

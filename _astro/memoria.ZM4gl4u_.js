@@ -1,0 +1,1 @@
+import{a as e,i as t,s as n}from"./richiesta.DzYJZHXY.js";var r=JSON.parse(document.getElementById(`catalogo`)?.textContent||`{}`),i=t(window),a=new Set(Object.keys(r)),o=`richiesta-cambiata`,s=()=>e(i,a);function c(e){let t=e(s());return n(i,t),window.dispatchEvent(new Event(o)),t}export{s as i,c as n,r,o as t};
