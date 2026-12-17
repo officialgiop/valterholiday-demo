@@ -4,7 +4,7 @@ ul[data-astro-cid-ty4yemsb]{margin:0;padding:0;list-style:none}.quadro[data-astr
 </style><script>(()=>{
 const avvisa=()=>alert('Versione dimostrativa: questa funzione non è attiva.');
 const ferma=(e)=>{e.preventDefault();e.stopImmediatePropagation();avvisa();};
-addEventListener('submit',ferma,true);
+addEventListener('submit',(e)=>{if(e.target.id!=='avvio')ferma(e);},true);
 addEventListener('click',(e)=>{const t=e.target.closest?.('a[href^="https://wa.me"],a[href^="https://api.whatsapp"],a[href^="mailto:"],a[href^="tel:"],#accedi-archivio,#salva,#condividi');if(t)ferma(e);},true);
 addEventListener('keydown',(e)=>{if(e.key==='Enter'&&e.target.id==='archivio-password')ferma(e);},true);
 window.open=()=>{avvisa();return null;};
